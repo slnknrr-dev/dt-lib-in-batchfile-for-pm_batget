@@ -10,6 +10,8 @@
 | lib | `dt` |
 | license | MIT |
 
+Номера дней, календарные даты, текущее время и интервалы — обычной арифметикой batch: то, что печатают `uptime`, `now`, `timethis` и `screenfetch`.
+
 Пакет [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin) — Unix-подобного окружения для Windows на batch.
 
 ## Установка
@@ -20,7 +22,7 @@ batget install dt
 
 ## Состояние
 
-Код переносится сюда из banix. Релиза пока нет.
+Работает. Код следует второму соглашению о вызове banix; вывод и коды выхода совпадают с первой версией.
 
 ## Лицензия
 

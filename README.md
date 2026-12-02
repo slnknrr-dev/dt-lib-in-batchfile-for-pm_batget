@@ -10,6 +10,8 @@ Dates and times for banix: day numbers, civil dates, current time, spans.
 | lib | `dt` |
 | license | MIT |
 
+Day numbers, civil dates, the current time and spans between times, in plain batch arithmetic: what `uptime`, `now`, `timethis` and `screenfetch` print.
+
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
 ## Install
@@ -20,7 +22,7 @@ batget install dt
 
 ## Status
 
-The code is being moved here from banix. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version.
 
 ## License
 
